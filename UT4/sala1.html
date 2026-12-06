@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sala 1 - El despacho</title>
+    <link rel="stylesheet" href="css/estilos.css">
+    <script src="js/sala1.js" defer></script>
+</head>
+<body>
+    <main class="contenedor">
+        <h1>Sala 1: El despacho del Dr. Vidal</h1>
+        <p>En una esquina hay una caja fuerte con un teclado de 4 dígitos. Examina el despacho.</p>
+
+        <section>
+            <h2>Examinar</h2>
+            <button id="escritorio">Escritorio</button>
+            <button id="cuadro">Cuadro</button>
+            <button id="agenda">Agenda</button>
+            <button id="papelera">Papelera</button>
+            <button id="lampara">Lámpara</button>
+            <p id="descripcion">Haz clic en algo para examinarlo.</p>
+        </section>
+
+        <section>
+            <h2>Caja fuerte</h2>
+            <input type="text" id="codigo" maxlength="4" placeholder="Código">
+            <button id="btnProbar">Probar código</button>
+            <p id="mensaje"></p>
+            <p id="intentos"></p>
+
+            <!-- Oculto hasta que se abre la caja fuerte -->
+            <div id="tarjeta" class="oculto">
+                <p class="exito" id="textoTarjeta"></p>
+            </div>
+        </section>
+
+        <button id="btnPuerta" disabled>Abrir la puerta</button>
+        <button id="btnReiniciar">Reiniciar sala</button>
+    </main>
+</body>
+</html>

@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sala 2 - El archivo</title>
+    <link rel="stylesheet" href="css/estilos.css">
+    <script src="js/sala2.js" defer></script>
+</head>
+<body>
+    <main class="contenedor">
+        <h1>Sala 2: El archivo</h1>
+        <p>
+            La puerta de salida pide una palabra secreta. Hay pistas repartidas por la sala,
+            pero cuidado: algunas son falsas. Cada letra real tiene un número que indica su posición.
+        </p>
+
+        <section>
+            <h2>Examinar</h2>
+            <!-- Los botones se generan desde JavaScript a partir del Map de pistas -->
+            <div id="objetos"></div>
+            <p id="descripcion">Haz clic en algo para examinarlo.</p>
+        </section>
+
+        <section>
+            <h2>Pistas encontradas</h2>
+            <p id="contador"></p>
+            <ul id="listaPistas"></ul>
+        </section>
+
+        <section>
+            <h2>Puerta</h2>
+            <input type="text" id="palabra" placeholder="Palabra secreta">
+            <button id="btnComprobar">Comprobar</button>
+            <p id="mensaje"></p>
+        </section>
+
+        <button id="btnReiniciar">Reiniciar sala</button>
+    </main>
+</body>
+</html>
