@@ -1,0 +1,76 @@
+/* Estilos sencillos y comunes a todas las páginas */
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #1e2228;
+    color: #e6e6e6;
+    margin: 0;
+    padding: 20px;
+}
+
+.contenedor {
+    max-width: 800px;
+    margin: 0 auto;
+}
+
+h1 {
+    color: #7fd1b9;
+}
+
+section {
+    background-color: #2a2f37;
+    padding: 15px;
+    margin-bottom: 15px;
+    border-radius: 6px;
+}
+
+button {
+    background-color: #3c6e71;
+    color: white;
+    border: none;
+    padding: 8px 14px;
+    margin: 4px;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #4d8a8e;
+}
+
+button:disabled {
+    background-color: #555;
+    cursor: not-allowed;
+}
+
+input {
+    padding: 7px;
+    border-radius: 4px;
+    border: 1px solid #888;
+}
+
+/* Clases que se añaden o quitan desde JavaScript con classList */
+
+.oculto {
+    display: none;
+}
+
+.exito {
+    color: #7fd17f;
+    font-weight: bold;
+}
+
+.error {
+    color: #ff7b7b;
+    font-weight: bold;
+}
+
+/* Objeto ya examinado (sala 2) */
+.visto {
+    background-color: #6b5b3e;
+}
+
+/* Candado abierto (sala 3) */
+.candado.abierto {
+    border: 2px solid #7fd17f;
+}
