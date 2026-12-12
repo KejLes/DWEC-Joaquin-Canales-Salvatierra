@@ -125,7 +125,23 @@ const btnReiniciar = document.getElementById("btnReiniciar");
 // Actualiza la pantalla según el estado del objeto despacho.
 // Se llama al cargar la página y después de cada intento.
 function actualizarPantalla() {
-	//TODO
+	intentos.textContent = `Intentos fallidos: ${despacho.cajaFuerte.intentos} / ${despacho.maxIntentos} · Alarmas: ${despacho.alarmas}`;
+
+	if (!despacho.cajaFuerte.bloqueada) {
+		// [TEMARIO] Encadenamiento opcional ?. (sección 4.6).
+		// Si "contenido" no existiera (undefined), cajaFuerte.contenido.objeto daría error;
+		// con ?. devuelve undefined sin romper el programa, y ?? pone un texto por defecto.
+		const objeto = despacho.cajaFuerte.contenido?.objeto ?? "nada";
+		const texto = despacho.cajaFuerte.contenido?.texto ?? "";
+
+		textoTarjeta.textContent = `Dentro hay: ${objeto}. Pone: «${texto}»`;
+		tarjeta.classList.remove("oculto");
+
+		// Caja abierta: ya no se puede probar más códigos y la puerta se habilita
+		inputCodigo.disabled = true;
+		btnProbar.disabled = true;
+		btnPuerta.disabled = false;
+	}
 }
 
 
