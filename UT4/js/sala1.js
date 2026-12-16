@@ -15,23 +15,16 @@
 // DATOS
 // -----------------------------------------------------------
 
-// Estado inicial de la caja fuerte. Es la "plantilla" que se clona
-// cada vez que hay que dejar la caja como al principio.
-// [REQUISITO SALA 1] Objeto anidado: "contenido" es un objeto dentro de otro objeto.
-const CAJA_INICIAL = {
-	bloqueada: true,
-	codigo: "4721",
-	intentos: 0,
-	contenido: {
-		objeto: "Tarjeta de acceso",
-		texto: "ARCHIVO - Nivel 2"
-	}
-};
+// -------------- Ejercicio 7 --------------
+import CAJA_INICIAL from "./modulos/cajaInicial.js";
+// -------------- Fin Ejercicio 7 --------------
+
 
 // Objeto principal de la sala
 const despacho = {
 	// [REQUISITO SALA 1] Propiedades de tipos de datos simples (string, number, boolean)
 	nombre: "Despacho del Dr. Vidal",
+	
 	maxIntentos: 3,
 	alarmas: 0,
 	puertaAbierta: false,
@@ -101,6 +94,22 @@ const despacho = {
 		return true;
 	}
 };
+
+
+// -------------- Ejercicio 1 --------------
+let despachoClon = {
+	...despacho,
+	descripciones: {...despacho.descripciones},
+	cajaFuerte: structuredClone(despacho.cajaFuerte)
+};
+console.log(despachoClon.examinar("cuadro"));
+console.log(despachoClon.cajaFuerte === despacho.cajaFuerte);
+// -------------- Fin Ejercicio 1 --------------
+
+// -------------- Ejercicio 2 --------------
+let{nombre, intentosMaximos, alarmas, puertaAbierta} = despachoClon;
+console.log(nombre, intentosMaximos, alarmas, puertaAbierta);
+// -------------- Fin Ejercicio 2 --------------
 
 
 // -----------------------------------------------------------

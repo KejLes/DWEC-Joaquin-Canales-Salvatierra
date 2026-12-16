@@ -45,6 +45,17 @@ const pistas = new Map([
 // repetidos: si el jugador examina dos veces el mismo objeto no se duplica.
 const pistasEncontradas = new Set();
 
+//  -------------- Ejercicio 3 --------------
+let pistasBonusArray = Array.from(pistas.values());
+let pistasBonusMap = pistasBonusArray.map(pista => ({... pista, orden: pista.orden * 10 }));
+console.log(pistasBonusMap);
+//  -------------- Fin Ejercicio 3 --------------
+
+//  -------------- Ejercicio 4 --------------
+// let pistasTexto = new Set(Array.from)
+//  -------------- Fin Ejercicio 4 --------------
+
+
 
 // -----------------------------------------------------------
 // ELEMENTOS DEL HTML
